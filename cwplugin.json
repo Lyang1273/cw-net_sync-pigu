@@ -1,0 +1,13 @@
+{
+  "id": "sync.lyang1273",
+  "name": "NetworkSync",
+  "version": "1.0.0",
+  "api_version": ">=0.4.0",
+  "entry": "main.py",
+  "author": "Lyang1273",
+  "description": "同步cw配置",
+  "url": "https://github.com/Lyang1273/cw-net_sync-pigu",
+  "readme": "README.md",
+  "icon": "icon.png",
+  "tag_ids": []
+}

@@ -1,0 +1,18 @@
+[project]
+name = "sync-lyang1273"
+version = "1.0.0"
+description = "同步cw配置"
+authors = [
+    {name = "Lyang1273"},
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "class-widgets-sdk",
+    "requests",
+    "loguru",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
